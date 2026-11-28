@@ -33,4 +33,4 @@
   </a>
 </p>
 
-![](https://github-readme-stats.vercel.app/api?username=NurkasymKairat&show_icons=true&hide_border=true&theme=github_dark)
+
