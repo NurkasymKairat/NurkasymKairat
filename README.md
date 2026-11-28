@@ -1,8 +1,8 @@
 <h1>Hi 👋, I'm Kairat Nurkasym</h1>
-<h3>Full-stack developer · Laravel & Go · Founder of <a href="https://kyronix.kz">Kyronix</a></h3>
+<h3>Full-stack developer · Laravel & Go · Founder of <a href="https://obro.kz">Obro AI</a></h3>
 
 - 🌍 Based in Almaty, Kazakhstan
-- 🚀 Building **[Kyronix](https://kyronix.kz)**: B2B AI automation and CRM systems for businesses
+- 🚀 Building **[Obro AI](https://obro.kz)**: voice & chat AI sales agents for businesses
 - 🛠️ Working daily with Laravel, writing backend services in Go
 - 🤖 Integrating LLMs and AI agents into real business workflows
 - 🎓 Digital Engineering @ Narxoz University
@@ -26,7 +26,7 @@
 ### 📫 Contacts
 
 <p align="left">
-  <a href="https://www.linkedin.com/in/YOUR_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/kairat-nurkasym-dev" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="40" alt="LinkedIn" />
   </a>
   <a href="https://t.me/kairatnurkasym17" target="_blank">
@@ -34,4 +34,4 @@
   </a>
 </p>
 
-![](https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&hide_border=true)
+![](https://github-readme-stats.vercel.app/api?username=NurkasymKairat&show_icons=true&hide_border=true&theme=github_dark)
